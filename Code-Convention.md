@@ -106,13 +106,7 @@ public String getFCont(String fp) {
 ----------------------------
 ### 5. Code Organization:
 
-Class Structure: Place package statements, import statements, class/interface declarations, and method declarations in a logical order.<br/><br/>
-Access Modifiers: Explicitly specify access modifiers (public, private, protected) for classes, methods, and variables.<br/><br/>
-Class Member Ordering: Organize class members (fields, constructors, methods) in a consistent and logical order.<br/><br/>
-It's worth noting that coding conventions can vary among programming languages, frameworks, and development teams. While the Java code convention is widely followed in the Java community, it's essential to adhere to the coding conventions specific to the language or framework you are working with. Additionally, within a team or organization, it's common to have their own coding conventions and style guides that may deviate slightly from the general conventions to meet specific requirements or preferences.
-
-
-For example, let's consider a UserService with some common service methods:
+위 컨벤션을 적용한 UserService Interface 예시:
 
 
 ``` java
