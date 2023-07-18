@@ -28,7 +28,8 @@ There is no exist correct answers. It is just a rule between you and me. That's 
 
 For example, let's consider a UserService with some common service methods:
 
-public interface UserService {
+
+`public interface UserService {
     User createUser(User user);
     void updateUser(User user);
     void deleteUser(Long id);
@@ -42,4 +43,4 @@ public interface UserService {
     void editUser(User user);
     void removeUser(Long id);
 }
-
+`
