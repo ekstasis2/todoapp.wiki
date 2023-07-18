@@ -1,8 +1,6 @@
 ### Definition
 There is no exist correct answers. It is just a rule between you and me. That's all.
 
-Avoid using reserved Words!!
-
 -------------------------
 1. CRUD Operations:
 -------------------------
@@ -44,3 +42,9 @@ public interface UserService {
 	void removeUser(Long id);
 }```
 
+-------------------------
+4. Avoid Using Reserved Words:
+-------------------------
+
+For instance, 
+test, java, etc
