@@ -47,15 +47,19 @@ There's an no answer, but just a promise with co-workers. (by Mr.Big)
 -------------------------
 
 Indentation: 4 spaces per indentation level (no tabs).
-Line Length: 80-120 characters per line.
-Braces: Opening braces on the same line, closing braces on a new line.
-Blank Lines: Use blank lines to separate logical sections of code for improved readability.
-Comments: Use descriptive comments to explain code functionality and intent.
-Code Organization:
-Class Structure: Place package statements, import statements, class/interface declarations, and method declarations in a logical order.
-Access Modifiers: Explicitly specify access modifiers (public, private, protected) for classes, methods, and variables.
-Class Member Ordering: Organize class members (fields, constructors, methods) in a consistent and logical order.
-It's worth noting that coding conventions can vary among programming languages, frameworks, and development teams. While the Java code convention is widely followed in the Java community, it's essential to adhere to the coding conventions specific to the language or framework you are working with. Additionally, within a team or organization, it's common to have their own coding conventions and style guides that may deviate slightly from the general conventions to meet specific requirements or preferences.
+<br/>Line Length: 80-120 characters per line.
+<br/>Braces: Opening braces on the same line, closing braces on a new line.
+<br/>Blank Lines: Use blank lines to separate logical sections of code for improved readability.
+<br/>Comments: Use descriptive comments to explain code functionality and intent.
+
+-------------------------
+5. Code Organization:
+-------------------------
+
+<br/><br/>Class Structure: Place package statements, import statements, class/interface declarations, and method declarations in a logical order.
+<br/><br/>Access Modifiers: Explicitly specify access modifiers (public, private, protected) for classes, methods, and variables.
+<br/><br/>Class Member Ordering: Organize class members (fields, constructors, methods) in a consistent and logical order.
+<br/><br/>It's worth noting that coding conventions can vary among programming languages, frameworks, and development teams. While the Java code convention is <br/><br/>widely followed in the Java community, it's essential to adhere to the coding conventions specific to the language or framework you are working with. Additionally, within a team or organization, it's common to have their own coding conventions and style guides that may deviate slightly from the general conventions to meet specific requirements or preferences.
 
 
 For example, let's consider a UserService with some common service methods:
