@@ -40,10 +40,9 @@ public interface UserService {
 	User createUser(User user);
 	void editUser(User user);
 	void removeUser(Long id);
-} ```
+}
 
 ```
-
 
 -------------------------
 1. Avoid Using Reserved Words:
