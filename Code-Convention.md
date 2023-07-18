@@ -42,8 +42,9 @@ public interface UserService {
 	void removeUser(Long id);
 }```
 
+
 -------------------------
-4. Avoid Using Reserved Words:
+1. Avoid Using Reserved Words:
 -------------------------
 
 For instance, 
