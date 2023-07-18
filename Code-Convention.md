@@ -24,7 +24,22 @@
 ### 2. Business Operations:
 
 - 특정 비즈니스 논리 또는 작업을 수행하는 메서드의 경우 작업 목적을 반영하는 설명적이고 의미 있는 이름을 사용하기로 한다.
-	+ For methods that perform specific business logic or operations, use descriptive and meaningful names that reflect the purpose of the operation.
+	+ 
+```
+public Product calculateDiscountedPrice(Product product) {
+    // Code to calculate the discounted price of a product
+}
+```
+```
+public void processPayment(Order order) {
+    // Code to process the payment for an order
+}
+```
+```
+public List<User> findUsersByRole(Role role) {
+    // Code to find users based on a specific role
+}
+```
 - 동사를 사용하여 수행 중인 작업을 나타내기로 한다.
 	+ ex) calculateTotal, sendEmail, approveRequest
 
