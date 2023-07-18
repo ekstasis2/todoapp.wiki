@@ -70,7 +70,29 @@ public boolean isPalindrome(String str) {
 }
 ```
 - 모호하거나 이해하기 어려울 수 있는 약어나 두문자어를 사용하지 마십시오.
-	+ Avoid using abbreviations or acronyms that may be ambiguous or hard to understand.
+```
+public void calcTotPrice(Product product) {
+    // Code to calculate the total price of a product
+}
+```
+
+```
+public boolean isUsrAuth(String usr, String pwd) {
+    // Code to check if a user is authenticated based on the provided credentials
+}
+```
+
+```
+public List<Prod> getAllProds() {
+    // Code to retrieve all products
+}
+```
+
+```
+public String getFCont(String fp) {
+    // Code to retrieve the content of a file given its file path
+}
+```
 
 ----------------------------
 ### 4. Code Formatting:
