@@ -97,19 +97,19 @@ public String getFCont(String fp) {
 ----------------------------
 ### 4. Code Formatting:
 
-Indentation: 4 spaces per indentation level (no tabs).
-<br/>Line Length: 80-120 characters per line.
-<br/>Braces: Opening braces on the same line, closing braces on a new line.
-<br/>Blank Lines: Use blank lines to separate logical sections of code for improved readability.
-<br/>Comments: Use descriptive comments to explain code functionality and intent.
+들여쓰기: 들여쓰기 수준당 4개의 공백(탭 없음).<br/>
+라인길이: 80-120 characters per line.<br/>
+중괄호: 같은 줄에서 여는 중괄호, 새 줄에서 닫는 중괄호.<br/>
+빈줄: 가독성을 높이기 위해 빈 줄을 사용하여 코드의 논리적 섹션 구분.<br/>
+주석: 설명 주석을 사용하여 코드 기능과 의도 설명.<br/>
 
 ----------------------------
 ### 5. Code Organization:
 
-<br/><br/>Class Structure: Place package statements, import statements, class/interface declarations, and method declarations in a logical order.
-<br/><br/>Access Modifiers: Explicitly specify access modifiers (public, private, protected) for classes, methods, and variables.
-<br/><br/>Class Member Ordering: Organize class members (fields, constructors, methods) in a consistent and logical order.
-<br/><br/>It's worth noting that coding conventions can vary among programming languages, frameworks, and development teams. While the Java code convention is <br/><br/>widely followed in the Java community, it's essential to adhere to the coding conventions specific to the language or framework you are working with. Additionally, within a team or organization, it's common to have their own coding conventions and style guides that may deviate slightly from the general conventions to meet specific requirements or preferences.
+Class Structure: Place package statements, import statements, class/interface declarations, and method declarations in a logical order.<br/><br/>
+Access Modifiers: Explicitly specify access modifiers (public, private, protected) for classes, methods, and variables.<br/><br/>
+Class Member Ordering: Organize class members (fields, constructors, methods) in a consistent and logical order.<br/><br/>
+It's worth noting that coding conventions can vary among programming languages, frameworks, and development teams. While the Java code convention is widely followed in the Java community, it's essential to adhere to the coding conventions specific to the language or framework you are working with. Additionally, within a team or organization, it's common to have their own coding conventions and style guides that may deviate slightly from the general conventions to meet specific requirements or preferences.
 
 
 For example, let's consider a UserService with some common service methods:
