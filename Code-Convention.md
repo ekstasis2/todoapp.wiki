@@ -1,6 +1,8 @@
 ### Definition
 There is no exist correct answers. It is just a rule between you and me. That's all.
 
+Avoid using reserved Words!!
+
 -------------------------
 1. CRUD Operations:
 -------------------------
