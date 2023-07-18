@@ -13,8 +13,7 @@ There's an no answer, but just a promise with co-workers. (by Mr.Big)
 그렇기 때문에 정답은 없다. <br/><br/>
 다만, 실무 경험을 토대로 좀 더 좋을 수 있는 한가지 대안 또는 방향성을 제시해볼 뿐이다. <br/>
 
--------------------------
-1. CRUD Operations:
+### CRUD Operations:
 -------------------------
 - 기본적인 CRUD (Create, Read, Update, Delete) 작업시 다음과 같이 명명할 수 있다:
 	+ create, save, or add for creating a new entity.
