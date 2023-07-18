@@ -13,25 +13,23 @@ There's an no answer, but just a promise with co-workers. (by Mr.Big)
 그렇기 때문에 정답은 없다. <br/><br/>
 다만, 실무 경험을 토대로 좀 더 좋을 수 있는 한가지 대안 또는 방향성을 제시해볼 뿐이다. <br/>
 
-### CRUD Operations:
--------------------------
+### 1. CRUD Operations:
 - 기본적인 CRUD (Create, Read, Update, Delete) 작업시 다음과 같이 명명할 수 있다:
 	+ create, save, or add for creating a new entity.
 	+ get, find, or retrieve for retrieving an entity or a list of entities.
 	+ update or edit for updating an existing entity.
 	+ delete or remove for deleting an entity.
 
--------------------------
-2. Business Operations:
--------------------------
+
+### 2. Business Operations:
+
 - 특정 비즈니스 논리 또는 작업을 수행하는 메서드의 경우 작업 목적을 반영하는 설명적이고 의미 있는 이름을 사용합니다.
 	+ For methods that perform specific business logic or operations, use descriptive and meaningful names that reflect the purpose of the operation.
 - 동사를 사용하여 수행 중인 작업을 나타냅니다.
 	+ Use verbs to indicate the action being performed (e.g., calculateTotal, sendEmail, approveRequest).
 
--------------------------
-3. Naming Conventions:
--------------------------
+### 3. Naming Conventions:
+
 - 메소드 이름에 CamelCase를 사용하십시오.
 	+ Class and Interface Names: CamelCase, with the first letter capitalized (e.g., MyClass, MyInterface).
 	+ Method and Variable Names: camelCase, with the first letter in lowercase (e.g., myMethod, myVariable).
@@ -44,10 +42,7 @@ There's an no answer, but just a promise with co-workers. (by Mr.Big)
 	+ Avoid using abbreviations or acronyms that may be ambiguous or hard to understand.
 
 
-
--------------------------
-4. Code Formatting:
--------------------------
+### 4. Code Formatting:
 
 Indentation: 4 spaces per indentation level (no tabs).
 <br/>Line Length: 80-120 characters per line.
@@ -55,9 +50,7 @@ Indentation: 4 spaces per indentation level (no tabs).
 <br/>Blank Lines: Use blank lines to separate logical sections of code for improved readability.
 <br/>Comments: Use descriptive comments to explain code functionality and intent.
 
--------------------------
-5. Code Organization:
--------------------------
+### 5. Code Organization:
 
 <br/><br/>Class Structure: Place package statements, import statements, class/interface declarations, and method declarations in a logical order.
 <br/><br/>Access Modifiers: Explicitly specify access modifiers (public, private, protected) for classes, methods, and variables.
@@ -84,9 +77,7 @@ public interface UserService {
 
 ```
 
--------------------------
-5. Avoid Using Reserved Words:
--------------------------
+### 5. Avoid Using Reserved Words:
 
 For instance, 
 test, java, etc
