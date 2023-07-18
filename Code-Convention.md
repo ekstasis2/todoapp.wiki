@@ -23,6 +23,25 @@ There is no exist correct answers. It is just a rule between you and me. That's 
 - Choose names that are concise, yet descriptive enough to convey the purpose of the method.
 - Avoid using abbreviations or acronyms that may be ambiguous or hard to understand.
 
+- Class and Interface Names: CamelCase, with the first letter capitalized (e.g., MyClass, MyInterface).
+- Method and Variable Names: camelCase, with the first letter in lowercase (e.g., myMethod, myVariable).
+- Constant Names: UPPERCASE_WITH_UNDERSCORES (e.g., MY_CONSTANT).
+- Package Names: Lowercase, separated by periods (e.g., com.example.project).
+
+-------------------------
+4. Code Formatting:
+-------------------------
+
+Indentation: 4 spaces per indentation level (no tabs).
+Line Length: 80-120 characters per line.
+Braces: Opening braces on the same line, closing braces on a new line.
+Blank Lines: Use blank lines to separate logical sections of code for improved readability.
+Comments: Use descriptive comments to explain code functionality and intent.
+Code Organization:
+Class Structure: Place package statements, import statements, class/interface declarations, and method declarations in a logical order.
+Access Modifiers: Explicitly specify access modifiers (public, private, protected) for classes, methods, and variables.
+Class Member Ordering: Organize class members (fields, constructors, methods) in a consistent and logical order.
+It's worth noting that coding conventions can vary among programming languages, frameworks, and development teams. While the Java code convention is widely followed in the Java community, it's essential to adhere to the coding conventions specific to the language or framework you are working with. Additionally, within a team or organization, it's common to have their own coding conventions and style guides that may deviate slightly from the general conventions to meet specific requirements or preferences.
 
 
 For example, let's consider a UserService with some common service methods:
@@ -45,7 +64,7 @@ public interface UserService {
 ```
 
 -------------------------
-4. Avoid Using Reserved Words:
+5. Avoid Using Reserved Words:
 -------------------------
 
 For instance, 
