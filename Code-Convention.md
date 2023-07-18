@@ -126,7 +126,7 @@ public interface UserService {
 ```
 
 ----------------------------
-### 5. Avoid Using Reserved Words:
+### 6. Avoid Using Reserved Words:
 
 For instance, 
 test, java, etc
