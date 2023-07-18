@@ -1,15 +1,18 @@
 ### Summary
+There's an no answer, but just a promise with co-workers. (by Mr.Big)
+
 코드 컨벤션이란 반드시 지켜야 하는 율법이 아니다. 
+<br/>
 <br/>그보다는 작업자들 간의 신뢰를 바탕으로 한 우리들만의 약속에 가깝다. 
 <br/>그렇기 때문에 정답은 없다. 
 <br/>다만, 그동안 실무 경험에서 채득한 좀 더 좋을 수 있는 방향성을 제시해볼 뿐이다. 
 
-There's an no answer, but just a rule.
+
 
 -------------------------
 1. CRUD Operations:
 -------------------------
-- For basic CRUD (Create, Read, Update, Delete) operations, the method names can be:
+- 기본적인 CRUD (Create, Read, Update, Delete) 작업시 다음과 같이 명명할 수 있다:
 	+ create, save, or add for creating a new entity.
 	+ get, find, or retrieve for retrieving an entity or a list of entities.
 	+ update or edit for updating an existing entity.
