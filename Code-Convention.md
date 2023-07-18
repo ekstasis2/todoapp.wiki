@@ -1,5 +1,4 @@
-### Code Convention
-
+### Definition
 There is no exist correct answers. It is just a rule between you and me. That's all.
 
 -------------------------
