@@ -14,7 +14,7 @@
 
 ----------------------------
 ### 1. CRUD Operations:
-- 기본적인 CRUD (Create, Read, Update, Delete) 작업시 다음과 같이 명명할 수 있다:
+- 기본적인 CRUD (Create, Read, Update, Delete) 작업시 다음과 같이 명명하기로 한다:
 	+ create, save, or add for creating a new entity.
 	+ get, find, or retrieve for retrieving an entity or a list of entities.
 	+ update or edit for updating an existing entity.
@@ -23,10 +23,10 @@
 ----------------------------
 ### 2. Business Operations:
 
-- 특정 비즈니스 논리 또는 작업을 수행하는 메서드의 경우 작업 목적을 반영하는 설명적이고 의미 있는 이름을 사용합니다.
+- 특정 비즈니스 논리 또는 작업을 수행하는 메서드의 경우 작업 목적을 반영하는 설명적이고 의미 있는 이름을 사용하기로 한다.
 	+ For methods that perform specific business logic or operations, use descriptive and meaningful names that reflect the purpose of the operation.
-- 동사를 사용하여 수행 중인 작업을 나타냅니다.
-	+ Use verbs to indicate the action being performed (e.g., calculateTotal, sendEmail, approveRequest).
+- 동사를 사용하여 수행 중인 작업을 나타내기로 한다.
+	+ ex) calculateTotal, sendEmail, approveRequest
 
 ----------------------------
 ### 3. Naming Conventions:
