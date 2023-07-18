@@ -20,10 +20,10 @@ There is no exist correct answers. It is just a rule between you and me. That's 
 3. Naming Conventions:
 -------------------------
 - 메소드 이름에 CamelCase를 사용하십시오.
--- Class and Interface Names: CamelCase, with the first letter capitalized (e.g., MyClass, MyInterface).
--- Method and Variable Names: camelCase, with the first letter in lowercase (e.g., myMethod, myVariable).
--- Constant Names: UPPERCASE_WITH_UNDERSCORES (e.g., MY_CONSTANT).
--- Package Names: Lowercase, separated by periods (e.g., com.example.project).
+ + Class and Interface Names: CamelCase, with the first letter capitalized (e.g., MyClass, MyInterface).
+ + Method and Variable Names: camelCase, with the first letter in lowercase (e.g., myMethod, myVariable).
+ + Constant Names: UPPERCASE_WITH_UNDERSCORES (e.g., MY_CONSTANT).
+ + Package Names: Lowercase, separated by periods (e.g., com.example.project).
 
 - 간결하면서도 방법의 목적을 충분히 설명하는 이름을 선택하십시오.(Choose names that are concise, yet descriptive enough to convey the purpose of the method.)
 - 모호하거나 이해하기 어려울 수 있는 약어나 두문자어를 사용하지 마십시오.(Avoid using abbreviations or acronyms that may be ambiguous or hard to understand.)
