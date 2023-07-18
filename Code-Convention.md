@@ -13,8 +13,10 @@ There is no exist correct answers. It is just a rule between you and me. That's 
 -------------------------
 2. Business Operations:
 -------------------------
-- For methods that perform specific business logic or operations, use descriptive and meaningful names that reflect the purpose of the operation.
-- Use verbs to indicate the action being performed (e.g., calculateTotal, sendEmail, approveRequest).
+- 특정 비즈니스 논리 또는 작업을 수행하는 메서드의 경우 작업 목적을 반영하는 설명적이고 의미 있는 이름을 사용합니다.
+        + For methods that perform specific business logic or operations, use descriptive and meaningful names that reflect the purpose of the operation.
+- 동사를 사용하여 수행 중인 작업을 나타냅니다.
+        + Use verbs to indicate the action being performed (e.g., calculateTotal, sendEmail, approveRequest).
 
 -------------------------
 3. Naming Conventions:
