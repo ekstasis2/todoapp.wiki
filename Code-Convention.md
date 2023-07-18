@@ -1,5 +1,5 @@
 ### Summary
-There's an no answer, but just a promise with co-workers. (by Mr.Big)
+"There is no answer, only a promise with co-workers." (by Mr.Big)
 
 코드 컨벤션이란 무엇일까? <br/>
 오랜 시간 실무를 경험하며 스스로에게 되물었던 해묵은 질문이다. <br/><br/>
