@@ -108,8 +108,8 @@ public String getFCont(String fp) {
 
 ----------------------------
 ### 5. 예약어 사용금지:
-- 시스템적으로 이미 사용중인 예약어는 class/method/entity 명으로는 사용하지 않기로 한다.
-ex> test, java, class, method, etc
+- 시스템적으로 이미 사용중인 예약어는 class/method/entity 명으로는 사용하지 않기로 한다.<br/>
+(ex> test, java, class, method, etc)
 
 
 ----------------------------
