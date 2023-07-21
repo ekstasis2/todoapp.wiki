@@ -72,7 +72,7 @@ public boolean isPalindrome(String str) {
     // Code to check if a given string is a palindrome
 }
 ```
-- 모호하거나 이해하기 어려울 수 있는 약어나 두문자어를 사용하지 마십시오.
+- 모호하거나 이해하기 어려울 수 있는 약어나 두문자어를 사용하지 않기로 한다.
 ```
 public void calcTotPrice(Product product) {
     // Code to calculate the total price of a product
