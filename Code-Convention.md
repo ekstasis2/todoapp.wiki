@@ -50,10 +50,10 @@ public List<User> findUsersByRole(Role role) {
 ### 3. 명명 규칙:
 
 - 메소드 이름은 CamelCase를 사용한다.
-	+ Class and Interface Names: CamelCase, with the first letter capitalized (e.g., MyClass, MyInterface).
-	+ Method and Variable Names: camelCase, with the first letter in lowercase (e.g., myMethod, myVariable).
-	+ Constant Names: UPPERCASE_WITH_UNDERSCORES (e.g., MY_CONSTANT).
-	+ Package Names: Lowercase, separated by periods (e.g., com.example.project).
+	+ Class and Interface Names: CamelCase & 첫 글자는 대문자 (ex> MyClass, MyInterface)
+	+ Method and Variable Names: camelCase & 첫 글자는 소문자 (ex> myMethod, myVariable)
+	+ Constant Names: UPPERCASE_WITH_UNDERSCORES (ex> MY_CONSTANT)
+	+ Package Names: 소문자 (ex> com.example.project)
 
 - 간결하면서도 방법의 목적을 충분히 설명하는 이름을 사용한다.
 
