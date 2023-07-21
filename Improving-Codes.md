@@ -8,4 +8,3 @@
 - Programming Mistake Detector<br/>
 - 미사용 변수, 명명규칙 위반, 중복코드 등을 탐지하는 정적 코드 분석 도구이다.<br/>
 
-## 4. FindBug<br/>
