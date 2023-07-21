@@ -15,7 +15,7 @@
 이러한 사실을 바탕으로 아래 몇가지 약속들을 정리해 본다. <br/><br/>
 
 ----------------------------
-### 1. CRUD Operations:
+### 1. CRUD 작업시:
 - 기본적인 CRUD (Create, Read, Update, Delete) 작업시 다음과 같이 명명하기로 한다:
 	+ create, save, or add : 신규 메소드 또는 엔티티 생성시
 	+ get, find, or retrieve :  엔티티 또는 목록 조회시
@@ -23,7 +23,7 @@
 	+ delete or remove : 엔티티 삭제시.
 
 ----------------------------
-### 2. Business Operations:
+### 2. 비즈니스 로직 작업시:
 
 - 특정 비즈니스 논리 또는 작업을 수행하는 메서드의 경우 작업 목적을 반영하는 설명적이고 의미 있는 이름을 사용하기로 한다.
 	+ 
@@ -46,7 +46,7 @@ public List<User> findUsersByRole(Role role) {
 	+ ex) calculateTotal, sendEmail, approveRequest
 
 ----------------------------
-### 3. Naming Conventions:
+### 3. 명명 규칙:
 
 - 메소드 이름은 CamelCase를 사용한다.
 	+ Class and Interface Names: CamelCase, with the first letter capitalized (e.g., MyClass, MyInterface).
@@ -97,7 +97,7 @@ public String getFCont(String fp) {
 ```
 
 ----------------------------
-### 4. Code Formatting:
+### 4. Code 포멧:
 
 들여쓰기: 들여쓰기 수준당 4개의 공백(탭 없음).<br/>
 라인길이: 80-120 characters per line.<br/>
@@ -106,7 +106,13 @@ public String getFCont(String fp) {
 주석: 설명 주석을 사용하여 코드 기능과 의도 설명.<br/>
 
 ----------------------------
-### 5. Code Organization:
+### 5. 예약어 사용금지:
+- 시스템적으로 이미 사용중인 예약어는 class/method/entity 명으로는 사용하지 않기로 한다.
+ex> test, java, class, method, etc
+
+
+----------------------------
+### 6. Code 구성:
 
 위 컨벤션을 적용한 UserService Interface 예시:
 
@@ -126,9 +132,3 @@ public interface UserService {
 }
 
 ```
-
-----------------------------
-### 6. Avoid Using Reserved Words:
-
-For instance, 
-test, java, etc
