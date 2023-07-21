@@ -17,10 +17,10 @@
 ----------------------------
 ### 1. CRUD Operations:
 - 기본적인 CRUD (Create, Read, Update, Delete) 작업시 다음과 같이 명명하기로 한다:
-	+ create, save, or add for creating a new entity.
-	+ get, find, or retrieve for retrieving an entity or a list of entities.
-	+ update or edit for updating an existing entity.
-	+ delete or remove for deleting an entity.
+	+ create, save, or add : 신규 메소드 또는 엔티티 생성시
+	+ get, find, or retrieve :  엔티티 또는 목록 조회시
+	+ update or edit : 존재하는 엔티티 수정시
+	+ delete or remove : 엔티티 삭제시.
 
 ----------------------------
 ### 2. Business Operations:
